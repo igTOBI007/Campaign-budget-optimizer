@@ -154,18 +154,4 @@ This project was developed with assistance from OpenAI Codex. The human develope
 
 No `LICENSE` file is included. Redistribution rights for challenge-derived code and rules have not been confirmed, so this repository does not assume an open-source license. Confirm those rights before adding a license or publishing code that may be covered by challenge terms.
 
-## Publishing to GitHub
 
-Create a new empty repository named `campaign-budget-optimizer` from your GitHub account. Check that it is yours and that it contains no existing work before connecting it. This local checkout intentionally has no challenge remote.
-
-After reviewing the files and license status, add the new remote and push from the checkout:
-
-```bash
-git remote add origin https://github.com/<your-account>/campaign-budget-optimizer.git
-git status --short
-git add .
-git commit -m "Prepare campaign budget optimizer portfolio project"
-git push -u origin HEAD
-```
-
-No GitHub repository is created or changed by this project setup.
