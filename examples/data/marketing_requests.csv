@@ -1,0 +1,2 @@
+case_id,campaign_id,as_of,budget_usd,objective,success_event,secondary_metric,secondary_operator,secondary_limit_pct,question,outcome_value_usd,incentive_cost_usd
+case_demo,campaign_demo,2025-04-10,100.0,cost_per_outcome,confirmed_signup,refund_rate,<=,10,,,
