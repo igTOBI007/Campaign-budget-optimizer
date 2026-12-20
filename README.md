@@ -152,6 +152,4 @@ This project was developed with assistance from OpenAI Codex. The human develope
 
 ## License status
 
-No `LICENSE` file is included. Redistribution rights for challenge-derived code and rules have not been confirmed, so this repository does not assume an open-source license. Confirm those rights before adding a license or publishing code that may be covered by challenge terms.
-
-
+No `LICENSE` file is included. Redistribution rights for challenge-derived code and rules have not been confirmed, so this repository does not assume an open-source license. Confirm those rights before adding a license or redistributing any additional challenge-derived materials.
